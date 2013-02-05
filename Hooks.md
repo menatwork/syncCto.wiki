@@ -25,6 +25,9 @@ class MyClass extends Backend
 {
     public function MyFunction($intClientID, $arrSQL)
     {
+        // To something
+ 
+        // Merge last sql with new ones
         return array_merge((array) $arrSQL, array(
                     array(
                         'prepare' => 'DELETE FOMR tl_content WHERE id=?',
