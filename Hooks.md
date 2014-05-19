@@ -1,6 +1,7 @@
 ## syncExecuteFinalOperations
 Call user functions like update db, remove files or anything else. 
 Called after main synchronisation (db, files, maintenance).
+Called directly on the client.
 ```php
 $GLOBALS['TL_HOOKS']['syncExecuteFinalOperations'][] = array('MyClass', 'MyFunction');
 ```
@@ -16,7 +17,7 @@ class MyClass extends Backend
 
 ## syncDBUpdate
 Execute SQL-Commands after DB synchronisation.
-Only for SyncTo.  
+Only for SyncTo. SQL is create on Server and send to the client. 
 ```php
 $GLOBALS['TL_HOOKS']['syncDBUpdate'][] = array('MyClass', 'MyFunction');
 ```
@@ -41,7 +42,7 @@ class MyClass extends Backend
 
 ## syncDBUpdateBeforeDrop
 Execute query command before the old tables are dropped.
-Only for SyncTo. 
+Only for SyncTo. SQL is create on Server and send to the client.  
 ```php
 $GLOBALS['TL_HOOKS']['syncDBUpdateBeforeDrop'][] = array('MyClass', 'MyFunction');
 ```
