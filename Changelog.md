@@ -10,7 +10,7 @@
 * Remove the "Path" field from the client
 * Replace the ctoCommunication.php file with a real route
 * Correct the SQL Dumper to fit the current MySql / Maria DB version
-* Remove Backupd functions (Temporarly)
+* Remove backup functions (Temporarly)
 * Remove the maintenance functions from the sync (Temporarly)
 * Remove the Core-Sync features (permanently)
 
